@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataModelVersion": 1,
+  "id": "sess_86c65267-b2ca-44c9-9f0d-347ed1a739f6",
+  "title": "Build To-Do List Life Dashboard",
+  "agentMode": "vibe",
+  "workspacePaths": [
+    "c:\\Users\\it-pt\\Documents\\codcamp"
+  ],
+  "createdAt": "2026-07-17T01:37:07.359Z",
+  "lastModifiedAt": "2026-07-17T01:57:09.436Z",
+  "semanticReviewEnabled": true,
+  "ftaEnabled": false,
+  "specPlanEnabled": false,
+  "specWorkflow": "quick",
+  "specSkipClarificationEnabled": true,
+  "description": "Building a complete To-Do List Life Dashboard web app with HTML/CSS/JS for a coding camp assignment. Setting up project structure with all required features.",
+  "status": "in_progress"
+}

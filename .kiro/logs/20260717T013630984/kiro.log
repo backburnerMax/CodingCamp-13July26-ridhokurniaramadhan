@@ -1,0 +1,47 @@
+{"timestamp":"2026-07-17T01:36:31.509Z","level":"info","message":"File logging initialized at C:\\Users\\it-pt\\.kiro\\logs\\20260717T013630984"}
+{"timestamp":"2026-07-17T01:36:31.509Z","level":"info","message":"Initializing persistence at C:\\Users\\it-pt\\.kiro\\sessions"}
+{"timestamp":"2026-07-17T01:36:31.564Z","level":"info","message":"[SessionPersistence] Initialized persistence at C:\\Users\\it-pt\\.kiro\\sessions"}
+{"timestamp":"2026-07-17T01:36:31.564Z","level":"info","message":"Persistence initialized"}
+{"timestamp":"2026-07-17T01:36:31.574Z","level":"info","message":"[AgentTelemetry] Initialized {\"endpoint\":\"https://prod.us-east-1.telemetry.desktop.kiro.dev\",\"serviceName\":\"kiroAgent\"}"}
+{"timestamp":"2026-07-17T01:36:31.575Z","level":"info","message":"[KiroAgent] Remote MCP client initialized"}
+{"timestamp":"2026-07-17T01:36:31.575Z","level":"info","message":"[KiroAgent] remote-tools-discovery.create {\"client\":\"kiro-ide\"}"}
+{"timestamp":"2026-07-17T01:36:31.590Z","level":"info","message":"[KiroAgent] Cleared stale task execution statuses"}
+{"timestamp":"2026-07-17T01:36:31.590Z","level":"info","message":"[KiroAgent] Platform initialized"}
+{"timestamp":"2026-07-17T01:36:31.591Z","level":"info","message":"[KiroAgent] Resolved capabilities: {\"fsReadTextFile\":true,\"fsWriteTextFile\":true,\"kiroFsReadFile\":true,\"kiroFsWriteFile\":true,\"kiroFsStat\":true,\"kiroFsReadDirectory\":true,\"kiroFsDelete\":true,\"terminal\":true,\"secretStorage\":true,\"openExternalUrl\":true,\"knowledge\":false,\"infrastructureSafety\":true}"}
+{"timestamp":"2026-07-17T01:36:31.591Z","level":"info","message":"[RemoteToolsDiscovery] Fetching available Remote tools"}
+{"timestamp":"2026-07-17T01:36:31.591Z","level":"info","message":"[KiroAgent] Client supports ACP secret storage"}
+{"timestamp":"2026-07-17T01:36:31.591Z","level":"info","message":"[KiroAgent] Client supports ACP openExternalUrl"}
+{"timestamp":"2026-07-17T01:36:31.591Z","level":"info","message":"[KiroAgent] Stored clientInfo.name: kiro-ide"}
+{"timestamp":"2026-07-17T01:36:31.593Z","level":"info","message":"[KiroAgent] v2 hooks cache initialized (hooks load at session start)"}
+{"timestamp":"2026-07-17T01:36:31.593Z","level":"info","message":"Handshake: returning logging config with 3 channels at C:\\Users\\it-pt\\.kiro\\logs\\20260717T013630984"}
+{"timestamp":"2026-07-17T01:36:31.638Z","level":"info","message":"[KiroAgent] v2 hooks loaded 0 standalone hooks from .kiro/hooks/"}
+{"timestamp":"2026-07-17T01:36:31.652Z","level":"info","message":"[KiroAgent] v2 hooks loaded 0 Open Plugin hooks"}
+{"timestamp":"2026-07-17T01:36:31.653Z","level":"info","message":"fs.hooksReload.ok {\"system\":\"fs\",\"durationMs\":20}"}
+{"timestamp":"2026-07-17T01:36:31.684Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-17T01:36:33.209Z","level":"info","message":"[RemoteToolsDiscovery] Fetching available Remote tools"}
+{"timestamp":"2026-07-17T01:36:33.273Z","level":"info","message":"[KiroAgent] ACP session/new sessionId=sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae modeId=vibe idempotent=false"}
+{"timestamp":"2026-07-17T01:36:33.467Z","level":"info","message":"[GovernanceService] Resolved {\"enterprise\":false,\"provider\":\"BuilderId\",\"profileArn\":\"arn:aws:codewhisperer:us-east-1:638616132270:profile/AAAACCCCXXXX\",\"controlPlaneEndpoint\":\"(none)\",\"mcpDisabled\":false,\"mcpReason\":\"admin_disabled\",\"webToolsDisabled\":false,\"autonomousAgentsDisabled\":false,\"disabledReason\":\"(none)\",\"registryUrl\":\"(none)\",\"catalogSize\":0}"}
+{"timestamp":"2026-07-17T01:36:33.470Z","level":"info","message":"[KiroAgent] v2 hooks loaded 0 standalone hooks from .kiro/hooks/"}
+{"timestamp":"2026-07-17T01:36:33.471Z","level":"info","message":"[KiroAgent] v2 hooks loaded 0 Open Plugin hooks"}
+{"timestamp":"2026-07-17T01:36:33.471Z","level":"info","message":"fs.hooksReload.ok {\"system\":\"fs\",\"durationMs\":2}"}
+{"timestamp":"2026-07-17T01:36:33.499Z","level":"info","message":"fs.loadAgentProfiles.ok {\"system\":\"fs\",\"scope\":\"user\",\"durationMs\":5}"}
+{"timestamp":"2026-07-17T01:36:33.503Z","level":"info","message":"fs.loadAgentProfiles.ok {\"system\":\"fs\",\"scope\":\"workspace\",\"durationMs\":2}"}
+{"timestamp":"2026-07-17T01:36:34.281Z","level":"info","message":"policy.session.presets_seeded {\"sessionId\":\"sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae\",\"presets\":[\"edit-workspace\"]}"}
+{"timestamp":"2026-07-17T01:36:34.285Z","level":"info","message":"[AdapterFactory] read=ACP, write=ACP, stat=ACP, readDir=ACP, delete=ACP, terminal=ACP"}
+{"timestamp":"2026-07-17T01:36:34.285Z","level":"info","message":"[WorkspaceConnection] clientTools=3, hasClientIOTools=false, injectedFs=false, injectedTerminal=false"}
+{"timestamp":"2026-07-17T01:36:34.294Z","level":"info","message":"[ActivityLogPublisher] Publishing to https://runtime.us-east-1.kiro.dev"}
+{"timestamp":"2026-07-17T01:36:34.295Z","level":"info","message":"[KiroAgent] Skipping global context fetch (remoteMCPClient=true, executionEnvironment=local)"}
+{"timestamp":"2026-07-17T01:36:34.297Z","level":"info","message":"[KiroAgent] Saving session sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae to C:\\Users\\it-pt\\.kiro\\sessions"}
+{"timestamp":"2026-07-17T01:36:34.371Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-17T01:36:34.487Z","level":"info","message":"[SessionPersistence] Saved session sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae (0 messages) to C:\\Users\\it-pt\\.kiro\\sessions\\a202e6d76d3b9afe\\sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae"}
+{"timestamp":"2026-07-17T01:36:34.487Z","level":"info","message":"fs.saveSession.ok {\"system\":\"fs\",\"durationMs\":190}"}
+{"timestamp":"2026-07-17T01:36:34.488Z","level":"info","message":"[KiroAgent] Session sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae saved successfully"}
+{"timestamp":"2026-07-17T01:36:34.496Z","level":"info","message":"[RemoteToolsDiscovery] Fetching available Remote tools"}
+{"timestamp":"2026-07-17T01:36:34.731Z","level":"info","message":"session.new.total {\"sessionId\":\"sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae\",\"outcome\":\"resolved\",\"durationMs\":1460}"}
+{"timestamp":"2026-07-17T01:36:35.208Z","level":"info","message":"[KiroAgent] ACP session/load sessionId=sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae"}
+{"timestamp":"2026-07-17T01:36:35.214Z","level":"info","message":"[SessionPersistence] Loaded session sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae (0 messages) from C:\\Users\\it-pt\\.kiro\\sessions\\a202e6d76d3b9afe\\sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae"}
+{"timestamp":"2026-07-17T01:36:35.220Z","level":"info","message":"[KiroAgent] ACP session/load complete sessionId=sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae messages=0 at=2026-07-17T01:36:35.220Z"}
+{"timestamp":"2026-07-17T01:36:35.331Z","level":"info","message":"[RemoteToolsDiscovery] Discovered 7 Remote tools"}
+{"timestamp":"2026-07-17T01:36:35.923Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-17T01:36:36.374Z","level":"info","message":"[RemoteToolsDiscovery] Discovered 1 Remote tools"}
+{"timestamp":"2026-07-17T01:36:36.901Z","level":"info","message":"[RemoteToolsDiscovery] Discovered 7 Remote tools"}

@@ -1,0 +1,21 @@
+{"timestamp":"2026-07-14T03:34:56.763Z","level":"info","message":"File logging initialized at C:\\Users\\it-pt\\.kiro\\logs\\20260714T033456403"}
+{"timestamp":"2026-07-14T03:34:56.763Z","level":"info","message":"Initializing persistence at C:\\Users\\it-pt\\.kiro\\sessions"}
+{"timestamp":"2026-07-14T03:34:56.771Z","level":"info","message":"[SessionPersistence] Initialized persistence at C:\\Users\\it-pt\\.kiro\\sessions"}
+{"timestamp":"2026-07-14T03:34:56.771Z","level":"info","message":"Persistence initialized"}
+{"timestamp":"2026-07-14T03:34:56.777Z","level":"info","message":"[AgentTelemetry] Initialized {\"endpoint\":\"https://prod.us-east-1.telemetry.desktop.kiro.dev\",\"serviceName\":\"kiroAgent\"}"}
+{"timestamp":"2026-07-14T03:34:56.777Z","level":"info","message":"[KiroAgent] Remote MCP client initialized"}
+{"timestamp":"2026-07-14T03:34:56.777Z","level":"info","message":"[KiroAgent] remote-tools-discovery.create {\"client\":\"kiro-ide\"}"}
+{"timestamp":"2026-07-14T03:34:56.779Z","level":"info","message":"[KiroAgent] Cleared stale task execution statuses"}
+{"timestamp":"2026-07-14T03:34:56.779Z","level":"info","message":"[KiroAgent] Platform initialized"}
+{"timestamp":"2026-07-14T03:34:56.780Z","level":"info","message":"[KiroAgent] Resolved capabilities: {\"fsReadTextFile\":true,\"fsWriteTextFile\":true,\"kiroFsReadFile\":true,\"kiroFsWriteFile\":true,\"kiroFsStat\":true,\"kiroFsReadDirectory\":true,\"kiroFsDelete\":true,\"terminal\":true,\"secretStorage\":true,\"openExternalUrl\":true,\"knowledge\":false,\"infrastructureSafety\":true}"}
+{"timestamp":"2026-07-14T03:34:56.780Z","level":"info","message":"[RemoteToolsDiscovery] Fetching available Remote tools"}
+{"timestamp":"2026-07-14T03:34:56.780Z","level":"info","message":"[KiroAgent] Client supports ACP secret storage"}
+{"timestamp":"2026-07-14T03:34:56.780Z","level":"info","message":"[KiroAgent] Client supports ACP openExternalUrl"}
+{"timestamp":"2026-07-14T03:34:56.780Z","level":"info","message":"[KiroAgent] Stored clientInfo.name: kiro-ide"}
+{"timestamp":"2026-07-14T03:34:56.781Z","level":"info","message":"[KiroAgent] v2 hooks cache initialized (hooks load at session start)"}
+{"timestamp":"2026-07-14T03:34:56.781Z","level":"info","message":"Handshake: returning logging config with 3 channels at C:\\Users\\it-pt\\.kiro\\logs\\20260714T033456403"}
+{"timestamp":"2026-07-14T03:34:56.828Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-14T03:34:58.767Z","level":"info","message":"[RemoteToolsDiscovery] Fetching available Remote tools"}
+{"timestamp":"2026-07-14T03:34:59.634Z","level":"info","message":"[RemoteToolsDiscovery] Discovered 7 Remote tools"}
+{"timestamp":"2026-07-14T03:35:00.886Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-14T03:35:01.237Z","level":"info","message":"[RemoteToolsDiscovery] Discovered 1 Remote tools"}

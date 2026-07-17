@@ -1,0 +1,188 @@
+{"timestamp":"2026-07-14T13:14:05.651Z","level":"info","message":"File logging initialized at C:\\Users\\it-pt\\.kiro\\logs\\20260714T131405395"}
+{"timestamp":"2026-07-14T13:14:05.651Z","level":"info","message":"Initializing persistence at C:\\Users\\it-pt\\.kiro\\sessions"}
+{"timestamp":"2026-07-14T13:14:05.668Z","level":"info","message":"[SessionPersistence] Initialized persistence at C:\\Users\\it-pt\\.kiro\\sessions"}
+{"timestamp":"2026-07-14T13:14:05.668Z","level":"info","message":"Persistence initialized"}
+{"timestamp":"2026-07-14T13:14:05.675Z","level":"info","message":"[AgentTelemetry] Initialized {\"endpoint\":\"https://prod.us-east-1.telemetry.desktop.kiro.dev\",\"serviceName\":\"kiroAgent\"}"}
+{"timestamp":"2026-07-14T13:14:05.675Z","level":"info","message":"[KiroAgent] Remote MCP client initialized"}
+{"timestamp":"2026-07-14T13:14:05.675Z","level":"info","message":"[KiroAgent] remote-tools-discovery.create {\"client\":\"kiro-ide\"}"}
+{"timestamp":"2026-07-14T13:14:05.677Z","level":"info","message":"[KiroAgent] Cleared stale task execution statuses"}
+{"timestamp":"2026-07-14T13:14:05.677Z","level":"info","message":"[KiroAgent] Platform initialized"}
+{"timestamp":"2026-07-14T13:14:05.678Z","level":"info","message":"[KiroAgent] Resolved capabilities: {\"fsReadTextFile\":true,\"fsWriteTextFile\":true,\"kiroFsReadFile\":true,\"kiroFsWriteFile\":true,\"kiroFsStat\":true,\"kiroFsReadDirectory\":true,\"kiroFsDelete\":true,\"terminal\":true,\"secretStorage\":true,\"openExternalUrl\":true,\"knowledge\":false,\"infrastructureSafety\":true}"}
+{"timestamp":"2026-07-14T13:14:05.678Z","level":"info","message":"[RemoteToolsDiscovery] Fetching available Remote tools"}
+{"timestamp":"2026-07-14T13:14:05.678Z","level":"info","message":"[KiroAgent] Client supports ACP secret storage"}
+{"timestamp":"2026-07-14T13:14:05.678Z","level":"info","message":"[KiroAgent] Client supports ACP openExternalUrl"}
+{"timestamp":"2026-07-14T13:14:05.679Z","level":"info","message":"[KiroAgent] Stored clientInfo.name: kiro-ide"}
+{"timestamp":"2026-07-14T13:14:05.680Z","level":"info","message":"[KiroAgent] v2 hooks cache initialized (hooks load at session start)"}
+{"timestamp":"2026-07-14T13:14:05.680Z","level":"info","message":"Handshake: returning logging config with 3 channels at C:\\Users\\it-pt\\.kiro\\logs\\20260714T131405395"}
+{"timestamp":"2026-07-14T13:14:05.700Z","level":"info","message":"hooks.v2.executionDisabledUntrustedWorkspace"}
+{"timestamp":"2026-07-14T13:14:05.712Z","level":"info","message":"[KiroAgent] v2 hooks loaded 0 standalone hooks from .kiro/hooks/"}
+{"timestamp":"2026-07-14T13:14:05.716Z","level":"info","message":"[KiroAgent] v2 hooks loaded 0 Open Plugin hooks"}
+{"timestamp":"2026-07-14T13:14:05.716Z","level":"info","message":"fs.hooksReload.ok {\"system\":\"fs\",\"durationMs\":15}"}
+{"timestamp":"2026-07-14T13:14:05.726Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-14T13:14:07.729Z","level":"info","message":"[RemoteToolsDiscovery] Fetching available Remote tools"}
+{"timestamp":"2026-07-14T13:14:07.982Z","level":"info","message":"[KiroAgent] ACP session/new sessionId=sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff modeId=vibe idempotent=false"}
+{"timestamp":"2026-07-14T13:14:07.991Z","level":"info","message":"[RemoteToolsDiscovery] Discovered 7 Remote tools"}
+{"timestamp":"2026-07-14T13:14:08.051Z","level":"info","message":"[GovernanceService] Resolved {\"enterprise\":false,\"provider\":\"BuilderId\",\"profileArn\":\"arn:aws:codewhisperer:us-east-1:638616132270:profile/AAAACCCCXXXX\",\"controlPlaneEndpoint\":\"(none)\",\"mcpDisabled\":false,\"mcpReason\":\"admin_disabled\",\"webToolsDisabled\":false,\"autonomousAgentsDisabled\":false,\"disabledReason\":\"(none)\",\"registryUrl\":\"(none)\",\"catalogSize\":0}"}
+{"timestamp":"2026-07-14T13:14:08.053Z","level":"info","message":"[KiroAgent] v2 hooks loaded 0 standalone hooks from .kiro/hooks/"}
+{"timestamp":"2026-07-14T13:14:08.054Z","level":"info","message":"[KiroAgent] v2 hooks loaded 0 Open Plugin hooks"}
+{"timestamp":"2026-07-14T13:14:08.054Z","level":"info","message":"fs.hooksReload.ok {\"system\":\"fs\",\"durationMs\":2}"}
+{"timestamp":"2026-07-14T13:14:08.078Z","level":"info","message":"fs.loadAgentProfiles.ok {\"system\":\"fs\",\"scope\":\"user\",\"durationMs\":3}"}
+{"timestamp":"2026-07-14T13:14:08.851Z","level":"info","message":"policy.session.presets_seeded {\"sessionId\":\"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff\",\"presets\":[\"edit-workspace\"]}"}
+{"timestamp":"2026-07-14T13:14:08.855Z","level":"info","message":"[AdapterFactory] read=ACP, write=ACP, stat=ACP, readDir=ACP, delete=ACP, terminal=ACP"}
+{"timestamp":"2026-07-14T13:14:08.855Z","level":"info","message":"[WorkspaceConnection] clientTools=3, hasClientIOTools=false, injectedFs=false, injectedTerminal=false"}
+{"timestamp":"2026-07-14T13:14:08.864Z","level":"info","message":"[ActivityLogPublisher] Publishing to https://runtime.us-east-1.kiro.dev"}
+{"timestamp":"2026-07-14T13:14:08.864Z","level":"info","message":"[KiroAgent] Skipping global context fetch (remoteMCPClient=true, executionEnvironment=local)"}
+{"timestamp":"2026-07-14T13:14:08.867Z","level":"info","message":"[KiroAgent] Saving session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff to C:\\Users\\it-pt\\.kiro\\sessions"}
+{"timestamp":"2026-07-14T13:14:08.882Z","level":"info","message":"[NodeProgressiveContextSource] Created directory: C:\\Users\\it-pt\\.kiro\\skills"}
+{"timestamp":"2026-07-14T13:14:08.883Z","level":"info","message":"[NodeSteeringDocumentSource] Created directory: C:\\Users\\it-pt\\.kiro\\steering"}
+{"timestamp":"2026-07-14T13:14:08.885Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-14T13:14:08.925Z","level":"info","message":"[SessionPersistence] Saved session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff (0 messages) to C:\\Users\\it-pt\\.kiro\\sessions\\6c5491b818631442\\sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:08.925Z","level":"info","message":"fs.saveSession.ok {\"system\":\"fs\",\"durationMs\":58}"}
+{"timestamp":"2026-07-14T13:14:08.925Z","level":"info","message":"[KiroAgent] Session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff saved successfully"}
+{"timestamp":"2026-07-14T13:14:09.214Z","level":"info","message":"session.new.total {\"sessionId\":\"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff\",\"outcome\":\"resolved\",\"durationMs\":1233}"}
+{"timestamp":"2026-07-14T13:14:09.693Z","level":"info","message":"[KiroAgent] ACP session/load sessionId=sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:09.698Z","level":"info","message":"[SessionPersistence] Loaded session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff (0 messages) from C:\\Users\\it-pt\\.kiro\\sessions\\6c5491b818631442\\sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:09.704Z","level":"info","message":"[KiroAgent] ACP session/load complete sessionId=sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff messages=0 at=2026-07-14T13:14:09.704Z"}
+{"timestamp":"2026-07-14T13:14:10.606Z","level":"info","message":"[RemoteToolsDiscovery] Discovered 1 Remote tools"}
+{"timestamp":"2026-07-14T13:14:10.656Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-14T13:14:19.347Z","level":"info","message":"[PolicySession] rebuild() complete: 14 rules parsed, engineActive=true, fatal=false"}
+{"timestamp":"2026-07-14T13:14:19.684Z","level":"info","message":"[SessionPersistence] Updated metadata for session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:21.903Z","level":"info","message":"[KiroAgent] ACP session/prompt sessionId=sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:21.908Z","level":"info","message":"[SessionPersistence] Appended 1 message(s) to session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:21.938Z","level":"info","message":"[agent-controller] Triggered new agent: spec-generation (autonomyMode=Autopilot)","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:21.944Z","level":"info","message":"[agent-controller] Progressing model queue {\"activeExecution\":false,\"queueSize\":1}","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:21.949Z","level":"info","message":"[ACPEventAdapter] Execution began: 83580fd0-1df1-48af-8980-2065b68a39da","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:21.954Z","level":"info","message":"[SessionPersistence] Appended 1 message(s) to session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:21.958Z","level":"info","message":"[SessionPersistence] Updated metadata for session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff"}
+{"timestamp":"2026-07-14T13:14:22.066Z","level":"info","message":"[SessionPersistence] Updated metadata for session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:22.119Z","level":"info","message":"[Steering] Populating steering for execution 83580fd0-1df1-48af-8980-2065b68a39da","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:22.120Z","level":"info","message":"[Steering] ExistingFiles:  in 83580fd0-1df1-48af-8980-2065b68a39da","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:22.156Z","level":"info","message":"[q-developer-converse] Sending GenerateAssistantResponse modelId=simple-task agentMode=intent-classification origin=AI_EDITOR streaming=true conversationId=sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:22.157Z","level":"info","message":"[q-developer-converse] Request payload: 52339 chars, 2 history messages, conversationId=sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:26.485Z","level":"info","message":"[SpecSubIntentDetection] classification result {\"classification\":\"specGeneration\",\"local\":{\"specGeneration\":0.1,\"taskExecution\":0.9},\"llm\":{\"specGeneration\":0.75,\"taskExecution\":0.25},\"final\":{\"specGeneration\":0.75,\"taskExecution\":0.25}}","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:26.498Z","level":"info","message":"[Tool agent Action] setup node","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:26.515Z","level":"info","message":"model.invoke.start","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:26.516Z","level":"info","message":"[Steering] Populating steering for execution 83580fd0-1df1-48af-8980-2065b68a39da","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:26.516Z","level":"info","message":"[Steering] ExistingFiles:  in 83580fd0-1df1-48af-8980-2065b68a39da","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:26.521Z","level":"info","message":"[SPEC_GRAPH] Tool selection: {\"toolCount\":9,\"toolIds\":[\"user_input\",\"analyze_requirements\",\"list_directory\",\"read_file\",\"read_files\",\"file_search\",\"grep_search\",\"kiro_powers\",\"invoke_sub_agent\"],\"isMergeVibeSpecEnabled\":false,\"isSpecOrchestratorMode\":false,\"useFullTools\":false}","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:26.536Z","level":"info","message":"[q-developer-converse] Sending GenerateAssistantResponse modelId=auto agentMode=spec origin=AI_EDITOR streaming=true conversationId=sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:26.538Z","level":"info","message":"[q-developer-converse] Request payload: 70494 chars, 0 history messages, conversationId=sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:33.941Z","level":"info","message":"[ACPEventAdapter] Execution yielded: 83580fd0-1df1-48af-8980-2065b68a39da","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:33.942Z","level":"info","message":"[Execution] adding pending user question {\"id\":\"tooluse_3YJNrrkEKuu2QS14F6dRON\",\"question\":\"**Is this a new feature or a bugfix?**\",\"options\":[{\"id\":\"tooluse_3YJNrrkEKuu2QS14F6dRON-option-0\",\"label\":\"Build a Feature\",\"description\":\"Implement new functionality or capabilities that don't exist yet\",\"recommended\":false},{\"id\":\"tooluse_3YJNrrkEKuu2QS14F6dRON-option-1\",\"label\":\"Fix a Bug\",\"description\":\"Fix something that's broken, crashing, or not working correctly\",\"recommended\":false},{\"id\":\"tooluse_3YJNrrkEKuu2QS14F6dRON-option-2\",\"label\":\"Quick Spec\",\"description\":\"Auto-generate requirements and design without review\",\"recommended\":false}]}","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:33.972Z","level":"info","message":"[SessionPersistence] Appended 1 message(s) to session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:14:33.982Z","level":"info","message":"[SessionPersistence] Appended 1 message(s) to session sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","conversationId":"sess_8b2c5975-82e2-4f2a-b5fe-3c21e19164ff","turnId":"83580fd0-1df1-48af-8980-2065b68a39da","rootTurnId":"83580fd0-1df1-48af-8980-2065b68a39da"}
+{"timestamp":"2026-07-14T13:24:07.931Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-14T13:43:52.189Z","level":"warn","message":"[ACPModelConfigProvider] Failed to refresh models: getaddrinfo ENOTFOUND management.us-east-1.kiro.dev"}
+{"timestamp":"2026-07-15T00:34:46.374Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T00:34:56.083Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T01:56:20.765Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T01:56:24.251Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T02:01:22.422Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:06:25.005Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:11:26.575Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:16:29.012Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:21:30.530Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:26:32.361Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:31:34.711Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:36:37.234Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:41:38.815Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:46:40.925Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:51:42.811Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:56:46.760Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T02:56:48.016Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T03:01:48.278Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:06:50.215Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:11:51.883Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:16:54.125Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:21:55.747Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:26:57.568Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:31:59.119Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:37:01.160Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:42:02.646Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:47:04.459Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:52:05.852Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:57:09.567Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T03:57:10.734Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T04:02:11.178Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:07:13.142Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:12:15.016Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:17:16.577Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:22:18.524Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:27:20.764Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:32:22.420Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:37:23.939Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:42:26.153Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:47:27.675Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:52:29.250Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:57:34.034Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T04:57:35.519Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T05:02:35.987Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:07:37.598Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:12:39.213Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:17:40.554Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:22:42.238Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:27:43.794Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:32:45.913Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:37:47.581Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:42:51.028Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:47:52.670Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:52:54.477Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:57:58.603Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T05:58:00.140Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T06:03:01.041Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:08:02.327Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:13:04.038Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:18:06.314Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:23:08.148Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:28:09.481Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:33:11.012Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:38:12.628Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:43:14.603Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:48:16.266Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:53:17.772Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:58:20.710Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T06:58:22.419Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T07:03:22.639Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:08:23.961Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:13:26.014Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:18:27.288Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:23:29.078Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:28:30.681Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:33:32.591Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:38:34.774Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:43:36.432Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:48:37.675Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:53:39.393Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:58:42.557Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T07:58:43.609Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T08:03:43.998Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:08:45.273Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:13:47.393Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:18:48.692Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:23:50.413Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:28:51.714Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:33:53.748Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:38:55.533Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:43:57.257Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:49:00.875Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:54:02.672Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:59:05.900Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T08:59:07.023Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T09:04:07.571Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:09:09.162Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:14:10.981Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:19:12.943Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:24:14.869Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:29:16.425Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:34:18.565Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:39:19.946Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:44:22.183Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:49:23.752Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:54:26.044Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:59:29.187Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T09:59:30.363Z","level":"info","message":"[KiroAgent] _kiro/mcp/toggle: enabled=true"}
+{"timestamp":"2026-07-15T10:04:30.843Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T10:09:32.469Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T10:14:34.312Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T10:19:35.475Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}
+{"timestamp":"2026-07-15T10:24:37.322Z","level":"info","message":"[ACPModelConfigProvider] Loaded 9 models"}

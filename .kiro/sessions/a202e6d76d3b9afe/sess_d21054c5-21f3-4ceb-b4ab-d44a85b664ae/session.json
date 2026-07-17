@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "sess_d21054c5-21f3-4ceb-b4ab-d44a85b664ae",
+  "title": "New Session",
+  "agentMode": "vibe",
+  "workspacePaths": [
+    "c:\\Users\\it-pt\\Documents\\Github"
+  ],
+  "createdAt": "2026-07-17T01:36:34.297Z",
+  "lastModifiedAt": "2026-07-17T01:36:34.406Z",
+  "semanticReviewEnabled": true,
+  "ftaEnabled": false,
+  "specPlanEnabled": false,
+  "specWorkflow": "quick",
+  "specSkipClarificationEnabled": true,
+  "dataModelVersion": 1
+}

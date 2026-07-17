@@ -1,0 +1,9 @@
+rules:
+  - capability: shell
+    effect: allow
+    match:
+      - mkdir *
+      - dir *
+      - git *
+      - 1 *
+      - Copy-Item *
